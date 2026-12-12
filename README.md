@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-robotaksi-otonom-yol`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -14,10 +18,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![ROS2](https://img.shields.io/badge/ROS2-Humble-orange)](https://docs.ros.org/en/humble/)
-[![CI](https://img.shields.io/badge/CI-GitHub_Actions-0db7ed?logo=githubactions&logoColor=white)](https://github.com/bahattinyunus/teknofest_robotaksi/actions)
+[![CI](https://img.shields.io/badge/CI-GitHub_Actions-0db7ed?logo=githubactions&logoColor=white)](https://github.com/bahattinyunus/teknofest-robotaksi-otonom-yol/actions)
 [![Tests](https://img.shields.io/badge/Tests-pytest-brightgreen?logo=pytest&logoColor=white)](https://pytest.org)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](docker/Dockerfile)
-[![Status](https://img.shields.io/badge/Status-Operational-brightgreen)](https://github.com/bahattinyunus/teknofest_robotaksi)
+[![Status](https://img.shields.io/badge/Status-Operational-brightgreen)](https://github.com/bahattinyunus/teknofest-robotaksi-otonom-yol)
 
 **"Yolu Görüyoruz, Geleceği Planlıyoruz."**
 *"We see the road, we plan the future."*
@@ -271,8 +275,8 @@ python tools/dashboard.py
 
 ```bash
 # Depoyu klonlayın
-git clone https://github.com/bahattinyunus/teknofest_robotaksi.git
-cd teknofest_robotaksi
+git clone https://github.com/bahattinyunus/teknofest-robotaksi-otonom-yol.git
+cd teknofest-robotaksi-otonom-yol
 
 # Python bağımlılıklarını yükleyin
 pip install -r requirements.txt
